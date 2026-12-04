@@ -1,0 +1,2325 @@
+{
+  "courses": {
+    "ics": "ICS · 计算机导论"
+  },
+  "materials": {
+    "ics-week13": {
+      "name": "UFUG1601 Week 13 Final Review",
+      "file": "UFUG1601_W13_FinalReview.pdf",
+      "pages": 65,
+      "course": "ics",
+      "description": "期末复习课件，部分页面显示不完整"
+    },
+    "ics-bilingual": {
+      "name": "UFUG1601 期末双语复习",
+      "file": "UFUG1601_期末双语复习.pdf",
+      "pages": 14,
+      "course": "ics",
+      "description": "对应 2025 年 12 月试卷的逐题复习"
+    },
+    "ics-guide": {
+      "name": "UFUG1601 Final Guide v2",
+      "file": "UFUG1601-final-guide-v2.pdf",
+      "pages": 58,
+      "course": "ics",
+      "description": "按主题讲解的中英双语复习手册"
+    },
+    "ics-exam": {
+      "name": "UFUG1601 期末试卷题目提取",
+      "file": "UFUG1601_期末试卷_题目提取.docx",
+      "course": "ics",
+      "description": "2025 年 12 月 19 日试卷的 Word 提取件"
+    }
+  },
+  "topics": [
+    {
+      "course": "ics",
+      "id": "ics-computer",
+      "chapter": 1,
+      "section": "1",
+      "title": "计算机组织",
+      "english": "Computer organization"
+    },
+    {
+      "course": "ics",
+      "id": "ics-representation",
+      "chapter": 1,
+      "section": "1",
+      "title": "寻址与数据表示",
+      "english": "Addressing and data representation"
+    },
+    {
+      "course": "ics",
+      "id": "ics-internet",
+      "chapter": 1,
+      "section": "1",
+      "title": "互联网与万维网",
+      "english": "Internet and the Web"
+    },
+    {
+      "course": "ics",
+      "id": "ics-python-basics",
+      "chapter": 2,
+      "section": "2",
+      "title": "Python 类型与转换",
+      "english": "Types and conversion"
+    },
+    {
+      "course": "ics",
+      "id": "ics-control",
+      "chapter": 2,
+      "section": "2",
+      "title": "条件与循环",
+      "english": "Control flow and loops"
+    },
+    {
+      "course": "ics",
+      "id": "ics-objects",
+      "chapter": 2,
+      "section": "2",
+      "title": "对象、引用与复制",
+      "english": "Objects, references and copying"
+    },
+    {
+      "course": "ics",
+      "id": "ics-containers",
+      "chapter": 2,
+      "section": "2",
+      "title": "容器与字符串",
+      "english": "Containers and strings"
+    },
+    {
+      "course": "ics",
+      "id": "ics-functions",
+      "chapter": 2,
+      "section": "2",
+      "title": "函数与返回值",
+      "english": "Functions and return values"
+    },
+    {
+      "course": "ics",
+      "id": "ics-files",
+      "chapter": 2,
+      "section": "2",
+      "title": "文件读写",
+      "english": "Text file I/O"
+    },
+    {
+      "course": "ics",
+      "id": "ics-recursion",
+      "chapter": 3,
+      "section": "3",
+      "title": "递归与基例",
+      "english": "Recursion and base cases"
+    },
+    {
+      "course": "ics",
+      "id": "ics-complexity",
+      "chapter": 3,
+      "section": "3",
+      "title": "循环计数与复杂度",
+      "english": "Operation counts and running time"
+    },
+    {
+      "course": "ics",
+      "id": "ics-search-sort",
+      "chapter": 3,
+      "section": "3",
+      "title": "查找、排序与遍历",
+      "english": "Search, sorting and traversal"
+    },
+    {
+      "course": "ics",
+      "id": "ics-data",
+      "chapter": 4,
+      "section": "4",
+      "title": "数据的组织与类型",
+      "english": "Data organization and types"
+    },
+    {
+      "course": "ics",
+      "id": "ics-numpy",
+      "chapter": 4,
+      "section": "4",
+      "title": "NumPy 数组",
+      "english": "NumPy arrays"
+    },
+    {
+      "course": "ics",
+      "id": "ics-pandas",
+      "chapter": 4,
+      "section": "4",
+      "title": "Pandas 表格",
+      "english": "Pandas DataFrames"
+    },
+    {
+      "course": "ics",
+      "id": "ics-plotting",
+      "chapter": 4,
+      "section": "4",
+      "title": "Matplotlib 绘图",
+      "english": "Matplotlib plotting"
+    },
+    {
+      "course": "ics",
+      "id": "ics-ai-intro",
+      "chapter": 5,
+      "section": "5",
+      "title": "AI、模型与提示工程",
+      "english": "AI, models and prompt engineering"
+    },
+    {
+      "course": "ics",
+      "id": "ics-learning",
+      "chapter": 5,
+      "section": "5",
+      "title": "学习类型与聚类",
+      "english": "Learning types and clustering"
+    },
+    {
+      "course": "ics",
+      "id": "ics-classification",
+      "chapter": 5,
+      "section": "5",
+      "title": "分类与决策边界",
+      "english": "Classification and decision boundaries"
+    },
+    {
+      "course": "ics",
+      "id": "ics-evaluation",
+      "chapter": 5,
+      "section": "5",
+      "title": "泛化与评估指标",
+      "english": "Generalization and evaluation"
+    }
+  ],
+  "questions": [
+    {
+      "id": "ics-2025-i-01",
+      "version": 1,
+      "topic": "ics-python-basics",
+      "family": "ics-python-basics",
+      "kind": "single",
+      "origin": "exam",
+      "title": "Python 的语言分类",
+      "knowledge": "面向对象与解释执行（Object-oriented programming; interpretation）",
+      "prompt": "Is Python usually regarded as an object-oriented, interpreted, or compiled programming language?",
+      "reference": "D · 既支持面向对象，也通常被归为解释型。",
+      "steps": [
+        "语言范式描述怎样组织程序，执行方式描述代码怎样运行。CPython 可以先产生字节码，再交由解释器执行。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 13,
+          "label": "Part 2，Python 名称与对象"
+        },
+        {
+          "source": "ics-bilingual",
+          "page": 1,
+          "label": "I.1 逐题讲解"
+        },
+        {
+          "source": "ics-exam",
+          "locator": "I.1",
+          "label": "2025 年 12 月 19 日试卷提取件"
+        }
+      ],
+      "answer": 3,
+      "options": [
+        "object-oriented only",
+        "interpreted only",
+        "compiled only",
+        "both object-oriented and interpreted"
+      ],
+      "paper_number": "I.1",
+      "paper_order": 1
+    },
+    {
+      "id": "ics-2025-i-02",
+      "version": 1,
+      "topic": "ics-control",
+      "family": "ics-control",
+      "kind": "single",
+      "origin": "exam",
+      "title": "Python 条件语句",
+      "knowledge": "条件语句与真值测试（Conditionals; truthiness）",
+      "prompt": "Which statement about Python conditional (or selection) statements is true?",
+      "reference": "A · 按题意是最合适的选项。",
+      "steps": [
+        "if 可对任意合法条件表达式做真值测试，例如 0 和空列表为假，非空列表为真。else 和 elif 可省略，条件语句可以嵌套。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 18,
+          "label": "Part 2，分支与循环"
+        },
+        {
+          "source": "ics-bilingual",
+          "page": 1,
+          "label": "I.2 逐题讲解"
+        },
+        {
+          "source": "ics-exam",
+          "locator": "I.2",
+          "label": "2025 年 12 月 19 日试卷提取件"
+        }
+      ],
+      "answer": 0,
+      "options": [
+        "It is capable of assessing any kind of expression within the condition.",
+        "It must have an else or elif block.",
+        "It permits only expressions that result in a Boolean value within the condition.",
+        "It does NOT support nested conditions."
+      ],
+      "paper_number": "I.2",
+      "paper_order": 2
+    },
+    {
+      "id": "ics-2025-i-03",
+      "version": 1,
+      "topic": "ics-representation",
+      "family": "ics-representation",
+      "kind": "single",
+      "origin": "exam",
+      "title": "32 位按字节寻址",
+      "knowledge": "按字节寻址与二进制容量（Byte-addressable memory; GiB）",
+      "prompt": "A computer uses 32-bits to address each single Byte in memory. What is the largest memory capacity that this computer supports?",
+      "reference": "C · 4 GiB，对应原题的 4G Bytes。",
+      "steps": [
+        "32 位地址有 2³² 个不同值，每个值对应 1 字节。2³² / 2³⁰ = 4 GiB。地址空间容量与实际装上的内存量是两回事。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 8,
+          "label": "Part 1 §5，Bits, Bytes and Powers of Two"
+        },
+        {
+          "source": "ics-bilingual",
+          "page": 2,
+          "label": "I.3 逐题讲解"
+        },
+        {
+          "source": "ics-exam",
+          "locator": "I.3",
+          "label": "2025 年 12 月 19 日试卷提取件"
+        }
+      ],
+      "answer": 2,
+      "options": [
+        "64K Bytes",
+        "16M Bytes",
+        "4G Bytes",
+        "1T Bytes"
+      ],
+      "paper_number": "I.3",
+      "paper_order": 3
+    },
+    {
+      "id": "ics-2025-i-04",
+      "version": 1,
+      "topic": "ics-ai-intro",
+      "family": "ics-ai-intro",
+      "kind": "single",
+      "origin": "exam",
+      "title": "机器思维测试的提出者",
+      "knowledge": "图灵测试与模仿游戏（Turing test; imitation game）",
+      "prompt": "Who proposed the first test to determine whether a machine is capable of thinking?",
+      "reference": "A · Alan Turing。",
+      "steps": [
+        "图灵在 1950 年提出模仿游戏。这里问的是机器智能测试，不是通用可计算性的定义。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 47,
+          "label": "Part 5 §5，Turing 与 AI 基础术语"
+        },
+        {
+          "source": "ics-bilingual",
+          "page": 2,
+          "label": "I.4 逐题讲解"
+        },
+        {
+          "source": "ics-exam",
+          "locator": "I.4",
+          "label": "2025 年 12 月 19 日试卷提取件"
+        }
+      ],
+      "answer": 0,
+      "options": [
+        "Alan Turing",
+        "John von Neumann",
+        "John McCarthy",
+        "Geoffrey Hinton"
+      ],
+      "paper_number": "I.4",
+      "paper_order": 4
+    },
+    {
+      "id": "ics-2025-i-05",
+      "version": 1,
+      "topic": "ics-internet",
+      "family": "ics-internet",
+      "kind": "single",
+      "origin": "exam",
+      "title": "互联网支持的用途",
+      "knowledge": "互联网、万维网与应用服务（Internet; Web; application services）",
+      "prompt": "Which application is supported by today’s Internet?",
+      "reference": "D · 三种应用均可由互联网支持。",
+      "steps": [
+        "互联网提供网络互联，万维网、电子邮件和文件共享都是建立在网络上的服务。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 11,
+          "label": "Part 1，Internet、Web 和 DNS 的区别"
+        },
+        {
+          "source": "ics-bilingual",
+          "page": 2,
+          "label": "I.5 逐题讲解"
+        },
+        {
+          "source": "ics-exam",
+          "locator": "I.5",
+          "label": "2025 年 12 月 19 日试卷提取件"
+        }
+      ],
+      "answer": 3,
+      "options": [
+        "the World Wide Web",
+        "email services",
+        "file sharing",
+        "all of the above"
+      ],
+      "paper_number": "I.5",
+      "paper_order": 5
+    },
+    {
+      "id": "ics-2025-i-06",
+      "version": 1,
+      "topic": "ics-containers",
+      "family": "ics-containers",
+      "kind": "single",
+      "origin": "exam",
+      "title": "键值对的数据结构",
+      "knowledge": "字典、键和值（Dictionary; key–value pair）",
+      "prompt": "Which data type is used to store data values in key-value pairs in Python?",
+      "reference": "C · dictionary。",
+      "steps": [
+        "字典用键定位对应的值。列表通过位置索引元素，集合存不同元素而不为每个元素指定值。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 21,
+          "label": "Part 2，Dictionary 与词频示例"
+        },
+        {
+          "source": "ics-bilingual",
+          "page": 3,
+          "label": "I.6 逐题讲解"
+        },
+        {
+          "source": "ics-exam",
+          "locator": "I.6",
+          "label": "2025 年 12 月 19 日试卷提取件"
+        }
+      ],
+      "answer": 2,
+      "options": [
+        "list",
+        "set",
+        "dictionary",
+        "pair"
+      ],
+      "paper_number": "I.6",
+      "paper_order": 6
+    },
+    {
+      "id": "ics-2025-i-07",
+      "version": 1,
+      "topic": "ics-python-basics",
+      "family": "ics-python-basics",
+      "kind": "single",
+      "origin": "exam",
+      "title": "字符串转换成整数",
+      "knowledge": "类型转换与 int（Type conversion; int）",
+      "prompt": "Which function can be used to convert a string to an integer in Python?",
+      "reference": "A · int()。",
+      "steps": [
+        "例如 int('123') 得到整数 123。str(123) 走相反方向，任意非整数字符串并不会自动转换成功。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 13,
+          "label": "Part 2，Python 基本类型"
+        },
+        {
+          "source": "ics-bilingual",
+          "page": 3,
+          "label": "I.7 逐题讲解"
+        },
+        {
+          "source": "ics-exam",
+          "locator": "I.7",
+          "label": "2025 年 12 月 19 日试卷提取件"
+        }
+      ],
+      "answer": 0,
+      "options": [
+        "int()",
+        "str()",
+        "number()",
+        "None of the above"
+      ],
+      "paper_number": "I.7",
+      "paper_order": 7
+    },
+    {
+      "id": "ics-2025-i-08",
+      "version": 1,
+      "topic": "ics-objects",
+      "family": "ics-objects",
+      "kind": "single",
+      "origin": "exam",
+      "title": "可变与不可变对象",
+      "knowledge": "对象可变性（Mutability and immutability）",
+      "prompt": "Which of the following is an example of immutable objects in Python?",
+      "reference": "A · string。",
+      "steps": [
+        "字符串的字符不能原地修改。list、dict 和 set 都允许原地更新，赋值产生的新名称并不会自动复制对象。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 15,
+          "label": "Part 2，名称绑定、原地修改与复制"
+        },
+        {
+          "source": "ics-bilingual",
+          "page": 3,
+          "label": "I.8 逐题讲解"
+        },
+        {
+          "source": "ics-exam",
+          "locator": "I.8",
+          "label": "2025 年 12 月 19 日试卷提取件"
+        }
+      ],
+      "answer": 0,
+      "options": [
+        "a string",
+        "a list",
+        "a dictionary",
+        "a set"
+      ],
+      "paper_number": "I.8",
+      "paper_order": 8
+    },
+    {
+      "id": "ics-2025-i-09",
+      "version": 1,
+      "topic": "ics-plotting",
+      "family": "ics-plotting",
+      "kind": "single",
+      "origin": "exam",
+      "title": "Matplotlib 支持的图形",
+      "knowledge": "折线图、柱状图与散点图（Line, bar and scatter plots）",
+      "prompt": "Which chart can be drawn using Python Matplotlib package?",
+      "reference": "D · 三种图均支持。",
+      "steps": [
+        "常用入口分别是 plt.plot、plt.bar、plt.scatter，选择哪种由要呈现的关系决定。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 40,
+          "label": "Part 4，按目的选择图形"
+        },
+        {
+          "source": "ics-bilingual",
+          "page": 3,
+          "label": "I.9 逐题讲解"
+        },
+        {
+          "source": "ics-exam",
+          "locator": "I.9",
+          "label": "2025 年 12 月 19 日试卷提取件"
+        }
+      ],
+      "answer": 3,
+      "options": [
+        "line chart",
+        "bar chart",
+        "scatter plot",
+        "all of the above"
+      ],
+      "paper_number": "I.9",
+      "paper_order": 9
+    },
+    {
+      "id": "ics-2025-i-10",
+      "version": 1,
+      "topic": "ics-data",
+      "family": "ics-data",
+      "kind": "single",
+      "origin": "exam",
+      "title": "自然语言文章的数据结构",
+      "knowledge": "非结构化数据（Unstructured data）",
+      "prompt": "An article written in natural languages is usually classified as?",
+      "reference": "B · unstructured data。",
+      "steps": [
+        "按题意，文章正文没有预定的逐记录字段模式。即使承载正文的文件具有标记，也要区分正文内容与文件容器。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 35,
+          "label": "Part 4，结构化、半结构化与非结构化"
+        },
+        {
+          "source": "ics-bilingual",
+          "page": 4,
+          "label": "I.10 逐题讲解"
+        },
+        {
+          "source": "ics-exam",
+          "locator": "I.10",
+          "label": "2025 年 12 月 19 日试卷提取件"
+        }
+      ],
+      "answer": 1,
+      "options": [
+        "structured data",
+        "unstructured data",
+        "semi-structured data",
+        "all of the above"
+      ],
+      "paper_number": "I.10",
+      "paper_order": 10
+    },
+    {
+      "id": "ics-2025-i-11",
+      "version": 1,
+      "topic": "ics-data",
+      "family": "ics-data",
+      "kind": "single",
+      "origin": "exam",
+      "title": "有固定字段的学生表",
+      "knowledge": "结构化数据与字段（Structured data; fields）",
+      "prompt": "A data sheet storing students’ personal information (name, id, age, address) in designed fields is usually classified as?",
+      "reference": "A · structured data。",
+      "steps": [
+        "每一行描述一个学生，列是预设的字段。字段是文本还是数字，不改变整张表的结构化形式。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 35,
+          "label": "Part 4，固定模式与数据组织"
+        },
+        {
+          "source": "ics-bilingual",
+          "page": 4,
+          "label": "I.11 逐题讲解"
+        },
+        {
+          "source": "ics-exam",
+          "locator": "I.11",
+          "label": "2025 年 12 月 19 日试卷提取件"
+        }
+      ],
+      "answer": 0,
+      "options": [
+        "structured data",
+        "unstructured data",
+        "semi-structured data",
+        "all of the above"
+      ],
+      "paper_number": "I.11",
+      "paper_order": 11
+    },
+    {
+      "id": "ics-2025-i-12",
+      "version": 1,
+      "topic": "ics-data",
+      "family": "ics-data",
+      "kind": "single",
+      "origin": "exam",
+      "title": "定量数据与名义数据",
+      "knowledge": "名义、离散与连续变量（Nominal, discrete and continuous variables）",
+      "prompt": "Which of the following does NOT belong to the Quantitative Data?",
+      "reference": "C · nominal data。",
+      "steps": [
+        "离散与连续是定量变量的两类。名义数据用来区分无排序的类别，即使用数字编码也不能当作有量纲的数。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 34,
+          "label": "Part 4，数据单元与变量类型"
+        },
+        {
+          "source": "ics-bilingual",
+          "page": 4,
+          "label": "I.12 逐题讲解"
+        },
+        {
+          "source": "ics-exam",
+          "locator": "I.12",
+          "label": "2025 年 12 月 19 日试卷提取件"
+        }
+      ],
+      "answer": 2,
+      "options": [
+        "discrete Data",
+        "continuous Data",
+        "nominal Data",
+        "All of the above belong to the Quantitative Data."
+      ],
+      "paper_number": "I.12",
+      "paper_order": 12
+    },
+    {
+      "id": "ics-2025-i-13",
+      "version": 1,
+      "topic": "ics-learning",
+      "family": "ics-learning",
+      "kind": "single",
+      "origin": "exam",
+      "title": "监督与无监督学习",
+      "knowledge": "训练标签与学习类型（Supervised vs. unsupervised learning）",
+      "prompt": "Which of the following is the main difference between supervised learning and unsupervised learning?",
+      "reference": "A · 区别是训练时是否有目标标签。",
+      "steps": [
+        "监督学习使用输入和目标的配对。无监督学习从没有任务标签的数据里找结构，例如聚类。数据大小或速度不是定义。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 47,
+          "label": "Part 5 §5，学习类型"
+        },
+        {
+          "source": "ics-bilingual",
+          "page": 5,
+          "label": "I.13 逐题讲解"
+        },
+        {
+          "source": "ics-exam",
+          "locator": "I.13",
+          "label": "2025 年 12 月 19 日试卷提取件"
+        }
+      ],
+      "answer": 0,
+      "options": [
+        "Supervised learning requires data labels, while unsupervised learning does not require data labels.",
+        "Unsupervised learning is usually faster than supervised learning.",
+        "Supervised learning works with numerical data only, while unsupervised learning works with more general data.",
+        "Unsupervised learning usually requires more data than supervised learning."
+      ],
+      "paper_number": "I.13",
+      "paper_order": 13
+    },
+    {
+      "id": "ics-2025-i-14",
+      "version": 1,
+      "topic": "ics-learning",
+      "family": "ics-learning",
+      "kind": "single",
+      "origin": "exam",
+      "title": "哪些任务通常有监督",
+      "knowledge": "分类与典型无监督降维（Classification; dimensionality reduction）",
+      "prompt": "Which of the following is NOT a supervised learning model or problem?",
+      "reference": "C · 按入门课程这里所指的是常见的无监督降维。",
+      "steps": [
+        "最近邻分类和线性分类用训练标签。常见的 PCA 只用特征，属于无监督降维；也存在有监督降维方法。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 47,
+          "label": "Part 5 §5，监督与无监督任务举例"
+        },
+        {
+          "source": "ics-bilingual",
+          "page": 5,
+          "label": "I.14 逐题讲解"
+        },
+        {
+          "source": "ics-exam",
+          "locator": "I.14",
+          "label": "2025 年 12 月 19 日试卷提取件"
+        }
+      ],
+      "answer": 2,
+      "options": [
+        "nearest neighbors classification",
+        "linear classification",
+        "dimensionality reduction",
+        "All of the above are supervised learning models."
+      ],
+      "paper_number": "I.14",
+      "paper_order": 14
+    },
+    {
+      "id": "ics-2025-i-15",
+      "version": 1,
+      "topic": "ics-ai-intro",
+      "family": "ics-ai-intro",
+      "kind": "single",
+      "origin": "exam",
+      "title": "课程题中的大语言模型名称",
+      "knowledge": "大语言模型与应用产品（LLM; model family; application）",
+      "prompt": "Which of the following is a name for Large Language Models (LLMs)?",
+      "reference": "D · 依题目对模型及产品名称的宽泛用法。",
+      "steps": [
+        "Qwen 对应模型家族，DeepSeek 可以指模型系列或产品。严格说 ChatGPT 是使用模型的应用名称，不能和具体模型版本等同。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 42,
+          "label": "Part 5 §1，LLM 是什么"
+        },
+        {
+          "source": "ics-bilingual",
+          "page": 5,
+          "label": "I.15 逐题讲解"
+        },
+        {
+          "source": "ics-exam",
+          "locator": "I.15",
+          "label": "2025 年 12 月 19 日试卷提取件"
+        }
+      ],
+      "answer": 3,
+      "options": [
+        "ChatGPT",
+        "DeepSeek",
+        "Qwen",
+        "All of the above are LLMs."
+      ],
+      "paper_number": "I.15",
+      "paper_order": 15
+    },
+    {
+      "id": "ics-2025-i-16",
+      "version": 1,
+      "topic": "ics-ai-intro",
+      "family": "ics-ai-intro",
+      "kind": "single",
+      "origin": "exam",
+      "title": "提示词与提示工程",
+      "knowledge": "提示工程与任务上下文（Prompt engineering; context）",
+      "prompt": "Which statement about Prompt Engineering is true?",
+      "reference": "D · A、B、C 都符合入门题的表述。",
+      "steps": [
+        "把目标、输入上下文和输出要求写清楚，再按结果迭代指令。提示还可以包含代码、结构化输入或多模态材料。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 43,
+          "label": "Part 5，使用提示指导模型"
+        },
+        {
+          "source": "ics-bilingual",
+          "page": 6,
+          "label": "I.16 逐题讲解"
+        },
+        {
+          "source": "ics-exam",
+          "locator": "I.16",
+          "label": "2025 年 12 月 19 日试卷提取件"
+        }
+      ],
+      "answer": 3,
+      "options": [
+        "A Prompt is natural language text describing the task that an AI model should perform.",
+        "Prompt Engineering is the process of crafting an instruction in order to produce better outputs from a generative AI model.",
+        "Prompt Engineering typically involves designing clear queries, adding relevant context, and refining wording to guide the model toward more accurate, useful, and consistent responses.",
+        "All of the above are true."
+      ],
+      "paper_number": "I.16",
+      "paper_order": 16
+    },
+    {
+      "id": "ics-2025-i-17",
+      "version": 1,
+      "topic": "ics-pandas",
+      "family": "ics-pandas",
+      "kind": "single",
+      "origin": "exam",
+      "title": "Pandas 与带标签的数据",
+      "knowledge": "DataFrame 的二维标签与 NumPy（DataFrame; labeled axes）",
+      "prompt": "Which statement about the Python Pandas library is correct?",
+      "reference": "D · 按配套复习资料的课程表述。",
+      "steps": [
+        "Pandas 提供 DataFrame，通常以 NumPy 或扩展数组等底层数据表示实现。原题 C 可理解为有行列标签的二维数据，DataFrame 本身固定为二维。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 38,
+          "label": "Part 4，Pandas Series 和 DataFrame"
+        },
+        {
+          "source": "ics-bilingual",
+          "page": 6,
+          "label": "I.17 逐题讲解"
+        },
+        {
+          "source": "ics-exam",
+          "locator": "I.17",
+          "label": "2025 年 12 月 19 日试卷提取件"
+        }
+      ],
+      "answer": 3,
+      "options": [
+        "It is built on top of the NumPy library.",
+        "It provides an efficient implementation of Python DataFrame.",
+        "It supports multidimensional arrays with attached row and column labels.",
+        "All of the above are correct."
+      ],
+      "paper_number": "I.17",
+      "paper_order": 17
+    },
+    {
+      "id": "ics-2025-i-18",
+      "version": 1,
+      "topic": "ics-plotting",
+      "family": "ics-plotting",
+      "kind": "single",
+      "origin": "exam",
+      "title": "绘制余弦曲线",
+      "knowledge": "用 NumPy 向量计算并绘图（linspace; vectorized cos; plot）",
+      "prompt": "For a given NumPy array x=numpy.linspace(0, 10, 1000), which statement draws the cosine curve y=cos(x)? (Assume that matplotlib.pyplot has been imported to your program)",
+      "reference": "A · matplotlib.pyplot.plot(x, numpy.cos(x))。",
+      "steps": [
+        "linspace 生成 x 采样点，numpy.cos 对数组逐元素计算，plot 按采样点绘制线图。draw 并不用来接收这一对 x、y 数据。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 40,
+          "label": "Part 4，Line chart"
+        },
+        {
+          "source": "ics-bilingual",
+          "page": 6,
+          "label": "I.18 逐题讲解"
+        },
+        {
+          "source": "ics-exam",
+          "locator": "I.18",
+          "label": "2025 年 12 月 19 日试卷提取件"
+        }
+      ],
+      "answer": 0,
+      "options": [
+        "matplotlib.pyplot.plot(x, numpy.cos(x))",
+        "matplotlib.pyplot.draw(x, numpy.cos(x))",
+        "matplotlib.pyplot.curve(x, numpy.cos(x))",
+        "None of the above"
+      ],
+      "paper_number": "I.18",
+      "paper_order": 18
+    },
+    {
+      "id": "ics-2025-i-19",
+      "version": 1,
+      "topic": "ics-evaluation",
+      "family": "ics-evaluation",
+      "kind": "single",
+      "origin": "exam",
+      "title": "训练与测试表现的分化",
+      "knowledge": "过拟合与泛化（Overfitting; generalization）",
+      "prompt": "As a machine learning model becomes more complex, its training error decreases but its testing error increases, which usually leads to:",
+      "reference": "A · overfitting。",
+      "steps": [
+        "随着复杂度增加，模型可能连训练集里的偶然噪声也学进去，训练误差继续下降，未见数据的表现却变差。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 46,
+          "label": "Part 5 §4，Generalization"
+        },
+        {
+          "source": "ics-bilingual",
+          "page": 7,
+          "label": "I.19 逐题讲解"
+        },
+        {
+          "source": "ics-exam",
+          "locator": "I.19",
+          "label": "2025 年 12 月 19 日试卷提取件"
+        }
+      ],
+      "answer": 0,
+      "options": [
+        "overfitting",
+        "underfitting",
+        "improved performance on future unseen data",
+        "none of the above"
+      ],
+      "paper_number": "I.19",
+      "paper_order": 19
+    },
+    {
+      "id": "ics-2025-i-20",
+      "version": 1,
+      "topic": "ics-learning",
+      "family": "ics-learning",
+      "kind": "single",
+      "origin": "exam",
+      "title": "聚类的目标和应用",
+      "knowledge": "无监督聚类、K-means 和图像分割（Clustering; K-means; segmentation）",
+      "prompt": "Which statement about the clustering problem is NOT correct:",
+      "reference": "D · 按配套复习取其「A、B、C 都正确」的用意。",
+      "steps": [
+        "A 描述聚类目标，B 给出典型算法，C 给出可能用途。原题问 NOT correct，而 D 为全对声明，因此字面上没有错误陈述。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 47,
+          "label": "Part 5 §5，无监督任务与聚类"
+        },
+        {
+          "source": "ics-bilingual",
+          "page": 7,
+          "label": "I.20 逐题讲解"
+        },
+        {
+          "source": "ics-exam",
+          "locator": "I.20",
+          "label": "2025 年 12 月 19 日试卷提取件"
+        }
+      ],
+      "answer": 3,
+      "options": [
+        "Clustering aims to divide data into groups, so that data within the same group are similar to each other, while data in different groups are different.",
+        "A popular clustering method is the k-means algorithm.",
+        "One application of clustering is in image segmentation, which divides a digital image into multiple meaningful parts.",
+        "All of the above are correct."
+      ],
+      "paper_number": "I.20",
+      "paper_order": 20
+    },
+    {
+      "id": "ics-2025-ii-01",
+      "version": 1,
+      "topic": "ics-ai-intro",
+      "family": "ics-ai-intro",
+      "kind": "written",
+      "origin": "exam",
+      "title": "三种人工智能应用",
+      "knowledge": "从任务识别 AI 应用（AI applications; task formulation）",
+      "prompt": "List three common artificial intelligence applications.",
+      "reference": "例如个性化推荐、评论情绪分类、欺诈检测。",
+      "steps": [
+        "选三个不同应用，并能指出各自预测什么，例如推荐系统预测相关性，情绪分类判断文本倾向。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 42,
+          "label": "Part 5，AI 的任务与例子"
+        },
+        {
+          "source": "ics-bilingual",
+          "page": 8,
+          "label": "II.1 逐题讲解"
+        },
+        {
+          "source": "ics-exam",
+          "locator": "II.1",
+          "label": "2025 年 12 月 19 日试卷提取件"
+        }
+      ],
+      "paper_number": "II.1",
+      "paper_order": 21
+    },
+    {
+      "id": "ics-2025-ii-02",
+      "version": 1,
+      "topic": "ics-complexity",
+      "family": "ics-complexity",
+      "kind": "number",
+      "origin": "exam",
+      "title": "三角形循环的加法次数",
+      "knowledge": "嵌套循环计数与等差数列（Nested-loop operation count）",
+      "prompt": "How many add operations in line 4 will be executed in the following Python program?\n\nNote: Given numbers N and start, range(N) returns a sequence of numbers from 0 to N-1; range(start, N) returns a sequence from start to N-1 if start < N.",
+      "reference": "4950 次。",
+      "steps": [
+        "固定 i，j 从 i+1 到 99，循环体执行 99−i 次。",
+        "总次数为 99+98+⋯+1+0 = 100×99/2 = 4950，乘法与 i+1 不在所问的第 4 行加法里。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 29,
+          "label": "Part 3，运行时间增长阶与嵌套循环"
+        },
+        {
+          "source": "ics-bilingual",
+          "page": 8,
+          "label": "II.2 逐题讲解"
+        },
+        {
+          "source": "ics-exam",
+          "locator": "II.2",
+          "label": "2025 年 12 月 19 日试卷提取件"
+        }
+      ],
+      "answer": "4950",
+      "code": "result = 0\nfor i in range(100):\n    for j in range(i+1, 100):\n        result = result + i * j",
+      "paper_number": "II.2",
+      "paper_order": 22
+    },
+    {
+      "id": "ics-2025-ii-03",
+      "version": 1,
+      "topic": "ics-learning",
+      "family": "ics-learning",
+      "kind": "written",
+      "origin": "exam",
+      "title": "开发 AI 应用的步骤",
+      "knowledge": "机器学习开发流程（Problem, collection, preprocessing, training, evaluation）",
+      "prompt": "Arrange the following steps in the correct order for developing an AI application:\n(a) collecting data\n(b) evaluating AI models\n(c) defining a problem\n(d) processing raw data\n(e) training AI models",
+      "reference": "c → a → d → e → b。",
+      "steps": [
+        "先定义问题，再按目标收集并处理原始数据，训练模型后用分开的数据评估。实际开发会据评估反馈返回前面的步骤。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 46,
+          "label": "Part 5 §4，训练与评估"
+        },
+        {
+          "source": "ics-bilingual",
+          "page": 8,
+          "label": "II.3 逐题讲解"
+        },
+        {
+          "source": "ics-exam",
+          "locator": "II.3",
+          "label": "2025 年 12 月 19 日试卷提取件"
+        }
+      ],
+      "paper_number": "II.3",
+      "paper_order": 23
+    },
+    {
+      "id": "ics-2025-ii-04",
+      "version": 1,
+      "topic": "ics-recursion",
+      "family": "ics-recursion",
+      "kind": "written",
+      "origin": "exam",
+      "title": "递归阶乘缺了什么",
+      "knowledge": "递归基例和非负阶乘（Base case; factorial）",
+      "prompt": "For a given non-negative input number n, what is the major problem with the following Python function that calculates its factorial, i.e., n!)?",
+      "reference": "缺少基例，导致递归不能结束。",
+      "steps": [
+        "当 n 到 0，原函数依然调用 factorial(-1)，最终触发 RecursionError。应让 0! = 1 成为停止条件。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 25,
+          "label": "Part 3，Base case and recursive case"
+        },
+        {
+          "source": "ics-bilingual",
+          "page": 9,
+          "label": "II.4 逐题讲解"
+        },
+        {
+          "source": "ics-exam",
+          "locator": "II.4",
+          "label": "2025 年 12 月 19 日试卷提取件"
+        }
+      ],
+      "code": "def factorial(n):\n    return n * factorial(n-1)",
+      "reference_code": "def factorial(n):\n    if n == 0:\n        return 1\n    return n * factorial(n - 1)",
+      "paper_number": "II.4",
+      "paper_order": 24
+    },
+    {
+      "id": "ics-2025-ii-05",
+      "version": 1,
+      "topic": "ics-numpy",
+      "family": "ics-numpy",
+      "kind": "written",
+      "origin": "exam",
+      "title": "Python list 与 NumPy array",
+      "knowledge": "数值数组的存储与向量化（Homogeneous dtype; locality; vectorization）",
+      "prompt": "Compare a Python list and a NumPy array. For each one, decide which is more or less efficient in memory usage and execution, and which is more or less flexible in the types it can hold.",
+      "reference": "典型数值场景下，NumPy 数组更节省内存、运算更高效。Python 列表可混合更多种类的对象。",
+      "steps": [
+        "数值数组以固定 dtype 存储值，可批量运算；Python 列表槽位存对象引用。比较针对常见数值数组，object dtype 或很小的工作负载不一定有相同优势。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 36,
+          "label": "Part 4，NumPy 数组和同质 dtype"
+        },
+        {
+          "source": "ics-bilingual",
+          "page": 9,
+          "label": "II.5 逐题讲解"
+        },
+        {
+          "source": "ics-week13",
+          "page": 45,
+          "label": "内存布局与局部性"
+        },
+        {
+          "source": "ics-exam",
+          "locator": "II.5",
+          "label": "2025 年 12 月 19 日试卷提取件"
+        }
+      ],
+      "paper_number": "II.5",
+      "paper_order": 25
+    },
+    {
+      "id": "ics-2025-iii-01",
+      "version": 1,
+      "topic": "ics-objects",
+      "family": "ics-objects",
+      "kind": "output",
+      "origin": "exam",
+      "title": "列表嵌套与顶层长度",
+      "knowledge": "列表 append、别名与自引用（Aliasing; append; self-reference）",
+      "prompt": "Write down the output of the following Python program.\n\nNote: (1). append() adds an element to the end of a list.\n(2). len() returns the number of elements in an object.",
+      "reference": "依次输出列表、3 和 4。",
+      "steps": [
+        "append 把传入的列表本身作为一个元素，lst2 的修改会通过 lst1 的引用看到。",
+        "len 只数最外层。lst1.append(lst1) 多放一个指向自己的元素，所以最后返回 4。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 15,
+          "label": "Part 2，赋值不复制与别名"
+        },
+        {
+          "source": "ics-bilingual",
+          "page": 10,
+          "label": "III.1 逐题讲解"
+        },
+        {
+          "source": "ics-week13",
+          "page": 46,
+          "label": "赋值与浅、深复制"
+        },
+        {
+          "source": "ics-exam",
+          "locator": "III.1",
+          "label": "2025 年 12 月 19 日试卷提取件"
+        }
+      ],
+      "answer": [
+        "['a', 'b', ['c', 'd', ['e', 'f']]]\n3\n4"
+      ],
+      "code": "lst1 = ['a', 'b']\nlst2 = ['c', 'd']\nlst3 = ['e', 'f']\nlst1.append(lst2)\nlst2.append(lst3)\nprint(lst1)\nprint(len(lst1))\nlst1.append(lst1)\nprint(len(lst1))",
+      "reference_code": "['a', 'b', ['c', 'd', ['e', 'f']]]\n3\n4",
+      "paper_number": "III.1",
+      "paper_order": 26
+    },
+    {
+      "id": "ics-2025-iii-02",
+      "version": 1,
+      "topic": "ics-control",
+      "family": "ics-control",
+      "kind": "output",
+      "origin": "exam",
+      "title": "用循环筛出素数",
+      "knowledge": "布尔标志、取模与素数判定（Flag; modulus; primality）",
+      "prompt": "Write down the output of the following Python program.\n\nNote: % is the modulo operator, i.e., 11 % 3 gives 2.",
+      "reference": "每个素数占一行。",
+      "steps": [
+        "对每个 i，检查 2 到 i−1 是否存在因子。i=2 时内层 range 为空，flag 保持 True。",
+        "发现任一整除项就将 flag 设为 False；后续迭代不会把它改回 True。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 18,
+          "label": "Part 2，循环、条件与跟踪"
+        },
+        {
+          "source": "ics-bilingual",
+          "page": 10,
+          "label": "III.2 逐题讲解"
+        },
+        {
+          "source": "ics-exam",
+          "locator": "III.2",
+          "label": "2025 年 12 月 19 日试卷提取件"
+        }
+      ],
+      "answer": [
+        "2\n3\n5\n7\n11\n13\n17\n19"
+      ],
+      "code": "for i in range(2, 20):\n    flag = True\n    for j in range(2, i):\n        if (i % j) == 0:\n            flag = False\n    if flag:\n        print(i)",
+      "reference_code": "2\n3\n5\n7\n11\n13\n17\n19",
+      "paper_number": "III.2",
+      "paper_order": 27
+    },
+    {
+      "id": "ics-2025-iii-03",
+      "version": 1,
+      "topic": "ics-recursion",
+      "family": "ics-base-conversion",
+      "kind": "output",
+      "origin": "exam",
+      "title": "递归把十进制数转八进制",
+      "knowledge": "整除、取余和进制转换（Floor division; remainder; base conversion）",
+      "prompt": "Write down the output of the following Python program.\n\nNote: (1). + combines two strings, i.e., \"HKUST\" + \"(GZ)\" gives \"HKUST(GZ)\".\n(2). // does the integer division, i.e., 11 // 3 gives 3.",
+      "reference": "输出 2322。",
+      "steps": [
+        "依次除以 8 得 1234→154→19→2，前三次余数依次是 2、2、3。",
+        "递归先输出最深的基例 2，再按返回顺序拼上 3、2、2。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 8,
+          "label": "Part 1 §5，进位与连续除法"
+        },
+        {
+          "source": "ics-bilingual",
+          "page": 11,
+          "label": "III.3 逐题讲解"
+        },
+        {
+          "source": "ics-exam",
+          "locator": "III.3",
+          "label": "2025 年 12 月 19 日试卷提取件"
+        }
+      ],
+      "answer": [
+        "2322"
+      ],
+      "code": "def c(N, k):\n    if N < k:\n        return str(N)\n    else:\n        return c(N // k, k) + str(N % k)\n\nprint(c(1234, 8))",
+      "reference_code": "2322",
+      "paper_number": "III.3",
+      "paper_order": 28
+    },
+    {
+      "id": "ics-2025-iii-04",
+      "version": 1,
+      "topic": "ics-search-sort",
+      "family": "ics-selection-sort",
+      "kind": "output",
+      "origin": "exam",
+      "title": "选择排序后的 NumPy 数组",
+      "knowledge": "选择排序、最小值下标和原地修改（Selection sort; in-place mutation）",
+      "prompt": "Write down the output of the following Python program.\n\nNote: numpy.array(list) creates a NumPy array from the given list.",
+      "reference": "输出由小到大排序后的数组。",
+      "steps": [
+        "m 始终记录尚未排序区间的当前最小值下标。每一轮把它换到 i。",
+        "数组传入函数时保持对象引用，原地交换后外部 numbers 已改变。NumPy 的默认输出没有列表式逗号。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 37,
+          "label": "Part 4，NumPy 数组排序和显示"
+        },
+        {
+          "source": "ics-bilingual",
+          "page": 11,
+          "label": "III.4 逐题讲解"
+        },
+        {
+          "source": "ics-exam",
+          "locator": "III.4",
+          "label": "2025 年 12 月 19 日试卷提取件"
+        }
+      ],
+      "answer": [
+        "[ 5 11 12 22 25 34 64 90]",
+        "[5 11 12 22 25 34 64 90]"
+      ],
+      "code": "import numpy as np\n\ndef f(array):\n    n = len(array)\n    for i in range(n):\n        m = i\n        for j in range(i + 1, n):\n            if array[j] < array[m]:\n                m = j\n        temp = array[m]\n        array[m] = array[i]\n        array[i] = temp\n    return\n\nnumbers = np.array([64, 34, 25, 12, 22, 11, 90, 5])\nf(numbers)\nprint(numbers)",
+      "reference_code": "[ 5 11 12 22 25 34 64 90]",
+      "paper_number": "III.4",
+      "paper_order": 29
+    },
+    {
+      "id": "ics-2025-iii-05",
+      "version": 1,
+      "topic": "ics-classification",
+      "family": "ics-linear-score",
+      "kind": "output",
+      "origin": "exam",
+      "title": "线性得分与阈值输出",
+      "knowledge": "加权和、偏置与严格阈值（Linear score; bias; threshold）",
+      "prompt": "Write down the output of the following Python program.",
+      "reference": "输出 1 和 0，分别占一行。",
+      "steps": [
+        "第一组得分为 2+1−2+6+0 = 7。第二组得分为 2+4−5+12−14 = −1。",
+        "本题 f 只在得分严格大于 0 时返回 1。若得分恰为 0，也返回 0。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 45,
+          "label": "Part 5，线性得分和阈值"
+        },
+        {
+          "source": "ics-bilingual",
+          "page": 12,
+          "label": "III.5 逐题讲解"
+        },
+        {
+          "source": "ics-exam",
+          "locator": "III.5",
+          "label": "2025 年 12 月 19 日试卷提取件"
+        }
+      ],
+      "answer": [
+        "1\n0"
+      ],
+      "code": "def f(t):\n    if t > 0:\n        return 1\n    else:\n        return 0\n\ndef feedforward(x, w, b):\n    total = b\n    for i in range(len(x)):\n        total = total + x[i] * w[i]\n    return f(total)\n\nw = [1, -1, 2, -2]\nb = 2\nprint(feedforward([1, 2, 3, 0], w, b))\nprint(feedforward([4, 5, 6, 7], w, b))",
+      "reference_code": "1\n0",
+      "paper_number": "III.5",
+      "paper_order": 30
+    },
+    {
+      "id": "ics-2025-iv-01",
+      "version": 1,
+      "topic": "ics-search-sort",
+      "family": "ics-binary-search",
+      "kind": "written",
+      "origin": "exam",
+      "title": "补全闭区间二分查找",
+      "knowledge": "二分查找的闭区间不变量（Binary search; inclusive interval）",
+      "prompt": "Binary search is a popular and efficient algorithm for finding an element (target) in a sorted list of numbers. It works by repeatedly dividing the search interval in half. If the target value is less than the middle item, the search focuses on the left half; otherwise, it focuses on the right half. This process continues until the target value is found or the interval is empty.\nComplete the following Python program which finds the index of the target value in sorted_list and prints the index.",
+      "reference": "按顺序填 len(sorted_list) - 1、target、left、right、-1。样例目标位于索引 3。",
+      "steps": [
+        "闭区间右边界初始化为最后一个有效下标，left > right 代表区间为空。",
+        "若中间值偏小，排除 mid 及左侧；偏大则排除 mid 及右侧。未找到按题目约定返回 -1。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 29,
+          "label": "Part 3，逐次折半与对数增长"
+        },
+        {
+          "source": "ics-bilingual",
+          "page": 13,
+          "label": "IV.1 逐题讲解"
+        },
+        {
+          "source": "ics-exam",
+          "locator": "IV.1",
+          "label": "2025 年 12 月 19 日试卷提取件"
+        }
+      ],
+      "code": "def binary_search(sorted_list, target):\n    left = 0\n    right = __________\n\n    while left <= right:\n        mid = left + (right - left) // 2\n        if sorted_list[mid] == __________:\n            return mid\n        elif sorted_list[mid] < target:\n            __________ = mid + 1\n        else:\n            __________ = mid - 1\n\n    return __________\n\nsorted_list = [1, 3, 5, 7, 9, 11, 13, 15, 17, 19]\ntarget = 7\nindex = binary_search(sorted_list, target)\nif index != -1:\n    print(\"The target is at index: \", index)\nelse:\n    print(\"The target is not in the list.\")",
+      "reference_code": "def binary_search(sorted_list, target):\n    left, right = 0, len(sorted_list) - 1\n    while left <= right:\n        mid = left + (right - left) // 2\n        if sorted_list[mid] == target:\n            return mid\n        if sorted_list[mid] < target:\n            left = mid + 1\n        else:\n            right = mid - 1\n    return -1",
+      "paper_number": "IV.1",
+      "paper_order": 31
+    },
+    {
+      "id": "ics-2025-iv-02",
+      "version": 1,
+      "topic": "ics-classification",
+      "family": "ics-nearest-neighbor",
+      "kind": "written",
+      "origin": "exam",
+      "title": "补全一最近邻分类",
+      "knowledge": "欧氏距离、最小距离下标与分类（Euclidean distance; argmin; 1-NN）",
+      "prompt": "Nearest Neighbor Classification assumes similar items are near each other. It classifies a new data point (test_data) by finding the closest point from the existing points (training_data) and assigning the new point with the class label of this closest point.\nBased on the descriptions, complete the following Python program for Nearest Neighbor Classification.",
+      "reference": "按顺序填 test_data、dist、dist、training_data、index。样例输出的标签为 ['A', 'A', 'B']。",
+      "steps": [
+        "外层逐个处理测试向量，内层计算它到每个带标签训练点的距离。",
+        "扫描当前 dist 列表找到最小距离的下标，用该下标在训练数据中取最后的类别字段。严格大于意味着同距离时保留较早样本。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 44,
+          "label": "Part 5，特征与分类"
+        },
+        {
+          "source": "ics-bilingual",
+          "page": 13,
+          "label": "IV.2 逐题讲解"
+        },
+        {
+          "source": "ics-exam",
+          "locator": "IV.2",
+          "label": "2025 年 12 月 19 日试卷提取件"
+        }
+      ],
+      "code": "import math\n\ndef euclidean_distance(s1, s2):\n    return math.sqrt((s1[0]-s2[0])**2 + (s1[1]-s2[1])**2)\n\ndef nearest_neighbors(training_data, test_data):\n    distances = []\n    labels = []\n    for sample1 in __________:\n        dist = []\n        for sample2 in training_data:\n            dist.append(euclidean_distance(sample1, sample2))\n        distances.append(__________)\n\n        index = 0\n        for i in range(1, len(__________)):\n            if dist[index] > dist[i]:\n                index = i\n        labels.append(__________[__________][2])\n\n    return labels\n\n# Each training sample is a list. The last ('A'/'B') is the class label.\ntraining_data = [\n    [2.0, 3.0, 'A'],\n    [1.0, 1.0, 'A'],\n    [4.0, 4.0, 'B'],\n    [5.0, 5.0, 'B'],\n    [3.5, 2.0, 'A'],\n    [5.5, 6.0, 'B']\n]\n\n# Test samples to classify. Each test sample is a list.\ntest_data = [[3.0, 3.0],\n             [2.0, 2.5],\n             [5.0, 6.0]\n]\n\n# Perform nearest neighbors classification and Print predicted labels\npredicted_labels = nearest_neighbors(training_data, test_data)\nprint(\"The predicted class labels are: \", predicted_labels)",
+      "reference_code": "for sample1 in test_data:\n    dist = []\n    for sample2 in training_data:\n        dist.append(euclidean_distance(sample1, sample2))\n    distances.append(dist)\n    index = 0\n    for i in range(1, len(dist)):\n        if dist[index] > dist[i]:\n            index = i\n    labels.append(training_data[index][2])",
+      "paper_number": "IV.2",
+      "paper_order": 32
+    },
+    {
+      "id": "ics-2025-iv-03",
+      "version": 1,
+      "topic": "ics-control",
+      "family": "ics-control",
+      "kind": "written",
+      "origin": "exam",
+      "title": "生成 Collatz 序列",
+      "knowledge": "奇偶分支、循环状态与输入转换（Parity; while loop; int conversion）",
+      "prompt": "The Collatz sequence is a sequence of numbers produced from a starting positive integer n by the following rules:\n(a) If n is even, divide it by 2.\n(b) If n is odd, multiply it by 3 and add 1.\n(c) Repeat the process indefinitely until n becomes 1.\nBased on the descriptions, complete the following collatz_sequence(n) function to produce the sequence as a list for input n, assuming n > 1 is a valid integer. Here are two examples. For input n = 3, the desired output is:\n[3, 10, 5, 16, 8, 4, 2, 1]\nFor input n = 4, the desired output is:\n[4, 2, 1]\n\nNote: Both technical correctness and logical conciseness will be evaluated.",
+      "reference": "以整数 n 起步，每次更新并附加，直到 1。",
+      "steps": [
+        "原题脚手架用 input()，因此函数先把收到的值转成 int。用 n % 2 判断奇偶，用 // 得到整数一半。",
+        "初始化结果为 [n]，在每次更新后 append，确保包含起点和最后的 1。按题目给定的规则生成序列。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 18,
+          "label": "Part 2，分支与 while"
+        },
+        {
+          "source": "ics-bilingual",
+          "page": 14,
+          "label": "IV.3 逐题讲解"
+        },
+        {
+          "source": "ics-exam",
+          "locator": "IV.3",
+          "label": "2025 年 12 月 19 日试卷提取件"
+        }
+      ],
+      "code": "def collatz_sequence(n):\n    # Your code starts here\n \n \n \n    # End of your code\n \nn = input(\"Please input a positive number:\")\nsequence = collatz_sequence(n)\nprint(sequence)",
+      "reference_code": "def collatz_sequence(n):\n    n = int(n)\n    sequence = [n]\n    while n != 1:\n        if n % 2 == 0:\n            n //= 2\n        else:\n            n = 3 * n + 1\n        sequence.append(n)\n    return sequence",
+      "paper_number": "IV.3",
+      "paper_order": 33
+    },
+    {
+      "id": "ics-2025-iv-04",
+      "version": 1,
+      "topic": "ics-containers",
+      "family": "ics-containers",
+      "kind": "written",
+      "origin": "exam",
+      "title": "生成杨辉三角",
+      "knowledge": "嵌套列表、下标与基于上一行构造（Nested lists; indexing; row construction）",
+      "prompt": "Yanghui’s Triangle (Pascal’s Triangle in the West) is a triangular array of numbers where the numbers in the left and right boundaries are all one and each other number is the sum of the two numbers directly above it.\nBased on the descriptions, complete the following generate_triangle(n) function to produce the first n rows of the triangle, with each row being a list. Here are two examples. For input n = 3, the desired output is:\n[1]\n[1, 1]\n[1, 2, 1]\nFor input n = 5, the desired output is:\n[1]\n[1, 1]\n[1, 2, 1]\n[1, 3, 3, 1]\n[1, 4, 6, 4, 1]\n\nNote: Both technical correctness and logical conciseness will be evaluated.",
+      "reference": "每次创建一个新列表，首尾为 1，内部项由上一行的相邻两项相加。",
+      "steps": [
+        "先把 input() 的值转成整数。第 i 行长度是 i+1，使用独立列表避免各行共享。",
+        "当 1 ≤ j < i 时令 row[j] = previous[j−1] + previous[j]，构造好再追加。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 16,
+          "label": "Part 2，嵌套列表与复制陷阱"
+        },
+        {
+          "source": "ics-bilingual",
+          "page": 14,
+          "label": "IV.4 逐题讲解"
+        },
+        {
+          "source": "ics-exam",
+          "locator": "IV.4",
+          "label": "2025 年 12 月 19 日试卷提取件"
+        }
+      ],
+      "code": "def generate_triangle(n):\n    # Your code starts here\n \n \n \n    # End of your code\n \nn = input(\"Please input a positive number:\")\ntriangle = generate_triangle(n)\nfor row in triangle:\n    print(row)",
+      "reference_code": "def generate_triangle(n):\n    triangle = []\n    for i in range(int(n)):\n        row = [1] * (i + 1)\n        for j in range(1, i):\n            previous = triangle[-1]\n            row[j] = previous[j - 1] + previous[j]\n        triangle.append(row)\n    return triangle",
+      "paper_number": "IV.4",
+      "paper_order": 34
+    },
+    {
+      "id": "ics-vn",
+      "version": 1,
+      "topic": "ics-computer",
+      "family": "ics-computer",
+      "kind": "single",
+      "origin": "variant",
+      "title": "存储程序模型",
+      "knowledge": "冯·诺依曼与存储程序（Von Neumann architecture）",
+      "prompt": "Which feature describes the usual von Neumann stored-program model?",
+      "reference": "指令和数据都存放在可寻址主存中。",
+      "steps": [
+        "CPU 从存储器取指令和数据，程序计数器指定下一条指令的位置。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 4,
+          "label": "Part 1，Stored-program model"
+        }
+      ],
+      "answer": 1,
+      "options": [
+        "Programs must be wired into the CPU.",
+        "Data and instructions can share main memory.",
+        "Every instruction must be stored only on disk.",
+        "The CPU cannot change which instruction runs next."
+      ]
+    },
+    {
+      "id": "ics-cpu-cycle",
+      "version": 1,
+      "topic": "ics-computer",
+      "family": "ics-computer",
+      "kind": "single",
+      "origin": "variant",
+      "title": "CPU 指令周期",
+      "knowledge": "取指、译码、执行（Fetch–decode–execute）",
+      "prompt": "Which sequence is the usual basic instruction cycle?",
+      "reference": "Fetch → decode → execute。",
+      "steps": [
+        "先取到指令比特，再按指令集解释操作和操作数，然后执行所需工作。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 6,
+          "label": "Part 1 §3，CPU instruction cycle"
+        }
+      ],
+      "answer": 2,
+      "options": [
+        "Decode → fetch → execute",
+        "Execute → fetch → decode",
+        "Fetch → decode → execute",
+        "Store → execute → fetch"
+      ]
+    },
+    {
+      "id": "ics-address-24",
+      "version": 1,
+      "topic": "ics-representation",
+      "family": "ics-representation",
+      "kind": "number",
+      "origin": "variant",
+      "title": "24 位按字节寻址",
+      "knowledge": "2ⁿ 地址、MiB 换算（Address space; MiB）",
+      "prompt": "A byte-addressable system has 24 address bits. What is the capacity in MiB?",
+      "reference": "16 MiB。",
+      "steps": [
+        "2²⁴ 个地址各标识 1 字节。1 MiB = 2²⁰ 字节，所以容量为 2⁴ MiB。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 8,
+          "label": "Part 1 §5，位宽与容量"
+        }
+      ],
+      "answer": "16"
+    },
+    {
+      "id": "ics-twos-complement",
+      "version": 1,
+      "topic": "ics-representation",
+      "family": "ics-representation",
+      "kind": "number",
+      "origin": "variant",
+      "title": "读 8 位二进制补码",
+      "knowledge": "有符号数补码（Two’s complement）",
+      "prompt": "Interpret 11110110 as an 8-bit two’s complement number. Give its decimal value.",
+      "reference": "−10。",
+      "steps": [
+        "按无符号数读是 246，最高位是 1，因此减去 2⁸ = 256。也可以逐位取反加一求大小。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 9,
+          "label": "Part 1，Two’s complement"
+        }
+      ],
+      "answer": "-10"
+    },
+    {
+      "id": "ics-float-rounding",
+      "version": 1,
+      "topic": "ics-representation",
+      "family": "ics-representation",
+      "kind": "output",
+      "origin": "variant",
+      "title": "二进制浮点的比较",
+      "knowledge": "浮点舍入与相等比较（Floating-point rounding）",
+      "prompt": "Write the Boolean printed by the program.",
+      "reference": "False。",
+      "steps": [
+        "0.1 和 0.2 不能在通常的二进制浮点中精确表示。它们的浮点和通常显示为 0.30000000000000004。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 10,
+          "label": "Part 1，浮点精度的 Python 例子"
+        }
+      ],
+      "answer": [
+        "False"
+      ],
+      "code": "print(0.1 + 0.2 == 0.3)",
+      "reference_code": "False"
+    },
+    {
+      "id": "ics-dns",
+      "version": 1,
+      "topic": "ics-internet",
+      "family": "ics-internet",
+      "kind": "single",
+      "origin": "variant",
+      "title": "DNS 在做什么",
+      "knowledge": "域名系统（Domain Name System）",
+      "prompt": "Which service commonly resolves a domain name to an IP address?",
+      "reference": "DNS。",
+      "steps": [
+        "DNS 解析域名。HTTP 是应用层传输协议，HTML 描述网页结构，IP 标识并连接网络节点。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 11,
+          "label": "Part 1，Web 与 DNS"
+        }
+      ],
+      "answer": 3,
+      "options": [
+        "HTML",
+        "HTTP",
+        "USB",
+        "DNS"
+      ]
+    },
+    {
+      "id": "ics-truthy",
+      "version": 1,
+      "topic": "ics-control",
+      "family": "ics-control",
+      "kind": "output",
+      "origin": "variant",
+      "title": "空容器和非空字符串的真值",
+      "knowledge": "真值测试（Truth value testing）",
+      "prompt": "Write the line printed by Python.",
+      "reference": "False True。",
+      "steps": [
+        "空列表的真值是假，字符串 '0' 有一个字符，所以是真。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 18,
+          "label": "Part 2，条件与布尔值"
+        }
+      ],
+      "answer": [
+        "False True"
+      ],
+      "code": "print(bool([]), bool('0'))",
+      "reference_code": "False True"
+    },
+    {
+      "id": "ics-append-alias",
+      "version": 1,
+      "topic": "ics-objects",
+      "family": "ics-objects",
+      "kind": "output",
+      "origin": "variant",
+      "title": "外层浅复制、内层仍共享",
+      "knowledge": "浅复制与共享引用（Shallow copy; shared reference）",
+      "prompt": "Write both lines printed by Python.",
+      "reference": "内层变动共享，外层新增不共享。",
+      "steps": [
+        "b 拥有新的外层列表，但 b[0] 与 a[0] 仍指向同一个内部列表。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 16,
+          "label": "Part 2，浅复制和嵌套列表"
+        },
+        {
+          "source": "ics-week13",
+          "page": 46,
+          "label": "浅复制与深复制"
+        }
+      ],
+      "answer": [
+        "[[1, 7], [2]]\n[[1, 7], [2], [3]]"
+      ],
+      "code": "a = [[1], [2]]\nb = a.copy()\nb[0].append(7)\nb.append([3])\nprint(a)\nprint(b)",
+      "reference_code": "[[1, 7], [2]]\n[[1, 7], [2], [3]]"
+    },
+    {
+      "id": "ics-slice",
+      "version": 1,
+      "topic": "ics-containers",
+      "family": "ics-containers",
+      "kind": "output",
+      "origin": "variant",
+      "title": "从步长读字符串切片",
+      "knowledge": "切片的起、止与步长（Slice start, stop and step）",
+      "prompt": "Write the line printed by Python.",
+      "reference": "CLUU。",
+      "steps": [
+        "从下标 0 开始，每隔两个位置取一个字符。CALCULUS 的下标 0、2、4、6 对应 C、L、U、U。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 17,
+          "label": "Part 2，索引与切片"
+        }
+      ],
+      "answer": [
+        "CLUU"
+      ],
+      "code": "word = 'CALCULUS'\nprint(word[::2])",
+      "reference_code": "CLUU"
+    },
+    {
+      "id": "ics-dictionary-count",
+      "version": 1,
+      "topic": "ics-containers",
+      "family": "ics-containers",
+      "kind": "output",
+      "origin": "variant",
+      "title": "更新字典中的词频",
+      "knowledge": "字典取值与默认值（Dictionary counting; get）",
+      "prompt": "Write both numbers printed by Python.",
+      "reference": "2 1。",
+      "steps": [
+        "每次看到词 w 时，读取已有次数，缺失则从 0 开始，再写回加一后的值。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 21,
+          "label": "Part 2，词频字典"
+        }
+      ],
+      "answer": [
+        "2 1"
+      ],
+      "code": "counts = {}\nfor word in ['ics', 'python', 'ics']:\n    counts[word] = counts.get(word, 0) + 1\nprint(counts['ics'], counts['python'])",
+      "reference_code": "2 1"
+    },
+    {
+      "id": "ics-print-vs-return",
+      "version": 1,
+      "topic": "ics-functions",
+      "family": "ics-functions",
+      "kind": "output",
+      "origin": "variant",
+      "title": "print 并不会返回打印的值",
+      "knowledge": "函数返回值与副作用（Return value; None; side effect）",
+      "prompt": "Write both lines printed by Python.",
+      "reference": "先打印 7，再打印 None。",
+      "steps": [
+        "show 执行自己的 print，之后走到函数末尾返回 None。外层 print 输出保存的返回值。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 19,
+          "label": "Part 2，print 与 return 的区别"
+        }
+      ],
+      "answer": [
+        "7\nNone"
+      ],
+      "code": "def show(x):\n    print(x + 1)\n\nvalue = show(6)\nprint(value)",
+      "reference_code": "7\nNone"
+    },
+    {
+      "id": "ics-with-open",
+      "version": 1,
+      "topic": "ics-files",
+      "family": "ics-files",
+      "kind": "single",
+      "origin": "variant",
+      "title": "文件模式与自动关闭",
+      "knowledge": "文本文件读取与上下文管理（Text I/O; context manager）",
+      "prompt": "Which mode opens an existing text file for reading in the Python snippet?",
+      "reference": "'r'。",
+      "steps": [
+        "'r' 表示读取；with 管理文件对象的生命周期，离开块时会关闭文件。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 18,
+          "label": "Part 2，代码块和执行流程"
+        },
+        {
+          "source": "ics-week13",
+          "page": 31,
+          "label": "Basic text I/O：open → read/write → close"
+        }
+      ],
+      "answer": 0,
+      "options": [
+        "'r'",
+        "'w'",
+        "'a'",
+        "'x'"
+      ],
+      "code": "with open('notes.txt', ___, encoding='utf-8') as file:\n    text = file.read()"
+    },
+    {
+      "id": "ics-digit-recursion",
+      "version": 1,
+      "topic": "ics-recursion",
+      "family": "ics-recursion",
+      "kind": "output",
+      "origin": "variant",
+      "title": "递归求数字各位之和",
+      "knowledge": "递归基例、整除与取模（Digit recursion; base case）",
+      "prompt": "Write the line printed by Python.",
+      "reference": "17。",
+      "steps": [
+        "5075 依次取出 5、7、0，最终到基例 5。把返回值累加得 5+0+7+5 = 17。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 26,
+          "label": "Part 3，递归处理十进制各位"
+        }
+      ],
+      "answer": [
+        "17"
+      ],
+      "code": "def digit_sum(n):\n    if n < 10:\n        return n\n    return digit_sum(n // 10) + n % 10\n\nprint(digit_sum(5075))",
+      "reference_code": "17"
+    },
+    {
+      "id": "ics-base-hex",
+      "version": 1,
+      "topic": "ics-recursion",
+      "family": "ics-base-conversion",
+      "kind": "output",
+      "origin": "variant",
+      "title": "递归把整数转成十六进制",
+      "knowledge": "递归进制转换和余数映射（Base conversion; remainder mapping）",
+      "prompt": "Write the line printed by Python.",
+      "reference": "FF。",
+      "steps": [
+        "255 除以 16 的商和余数都是 15。索引 15 的字符是 F，先输出高位，再拼低位。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 8,
+          "label": "Part 1，十六进制表示"
+        }
+      ],
+      "answer": [
+        "FF"
+      ],
+      "code": "digits = '0123456789ABCDEF'\ndef convert(n):\n    if n < 16:\n        return digits[n]\n    return convert(n // 16) + digits[n % 16]\n\nprint(convert(255))",
+      "reference_code": "FF"
+    },
+    {
+      "id": "ics-loop-n10",
+      "version": 1,
+      "topic": "ics-complexity",
+      "family": "ics-complexity",
+      "kind": "number",
+      "origin": "variant",
+      "title": "三角循环执行几次",
+      "knowledge": "嵌套 range 的迭代次数（Nested range; triangular count）",
+      "prompt": "How many times does the innermost line run?",
+      "reference": "45。",
+      "steps": [
+        "i 从 0 到 9，内层执行 i 次。0+⋯+9=45。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 29,
+          "label": "Part 3，嵌套循环增长阶"
+        }
+      ],
+      "answer": "45",
+      "code": "total = 0\nfor i in range(10):\n    for j in range(i):\n        total += 1"
+    },
+    {
+      "id": "ics-doubling",
+      "version": 1,
+      "topic": "ics-complexity",
+      "family": "ics-complexity",
+      "kind": "single",
+      "origin": "variant",
+      "title": "用倍增结果判断增长阶",
+      "knowledge": "倍增实验与二次增长（Doubling method; quadratic growth）",
+      "prompt": "A program takes roughly four times as long each time the input size doubles. Which model fits best?",
+      "reference": "O(N²) 是给出的选项中最合理的解释。",
+      "steps": [
+        "若主导项近似 cNᵖ，倍增比为 2ᵖ。观测约为 4，提示 p≈2。实验比值用于估计，不能单独证明渐近界。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 30,
+          "label": "Part 3 §4，Doubling Method"
+        }
+      ],
+      "answer": 2,
+      "options": [
+        "Constant",
+        "Linear",
+        "Quadratic",
+        "Cubic"
+      ]
+    },
+    {
+      "id": "ics-binary-empty",
+      "version": 1,
+      "topic": "ics-search-sort",
+      "family": "ics-binary-search",
+      "kind": "single",
+      "origin": "variant",
+      "title": "二分查找的空列表",
+      "knowledge": "闭区间空集与哨兵（Empty interval; sentinel）",
+      "prompt": "In inclusive binary search, what happens if the list is empty and left=0, right=len(a)-1?",
+      "reference": "right = −1，循环不会执行。",
+      "steps": [
+        "left ≤ right 初始为假，直接返回未找到哨兵。避免了访问不存在的 a[0]。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 29,
+          "label": "Part 3，逐次折半；对应 2025 IV.1"
+        }
+      ],
+      "answer": 1,
+      "options": [
+        "The first lookup is a[0].",
+        "The loop is skipped.",
+        "The loop must divide by zero.",
+        "It always returns index 0."
+      ]
+    },
+    {
+      "id": "ics-data-json",
+      "version": 1,
+      "topic": "ics-data",
+      "family": "ics-data",
+      "kind": "single",
+      "origin": "variant",
+      "title": "JSON 记录的组织形式",
+      "knowledge": "半结构化数据（Semi-structured data; JSON）",
+      "prompt": "A collection of JSON records uses keys, but many records have different fields. What is the usual classification?",
+      "reference": "半结构化数据。",
+      "steps": [
+        "键和嵌套层级提供结构，但记录不强制有完全相同的列。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 35,
+          "label": "Part 4，三种数据组织类型"
+        }
+      ],
+      "answer": 1,
+      "options": [
+        "Structured",
+        "Semi-structured",
+        "Unstructured",
+        "Continuous"
+      ]
+    },
+    {
+      "id": "ics-numpy-mask",
+      "version": 1,
+      "topic": "ics-numpy",
+      "family": "ics-numpy",
+      "kind": "output",
+      "origin": "variant",
+      "title": "布尔掩码筛选数组",
+      "knowledge": "向量化比较与布尔索引（Vectorized comparison; boolean indexing）",
+      "prompt": "Write the single line printed by Python.",
+      "reference": "输出数组 [ 5  8 13]。",
+      "steps": [
+        "a >= 5 生成逐元素布尔掩码。用它索引 a 只保留满足条件的元素，原顺序不变。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 37,
+          "label": "Part 4，Boolean masks"
+        }
+      ],
+      "answer": [
+        "[ 5  8 13]",
+        "[5 8 13]"
+      ],
+      "code": "import numpy as np\na = np.array([2, 5, 3, 8, 13])\nprint(a[a >= 5])",
+      "reference_code": "[ 5  8 13]"
+    },
+    {
+      "id": "ics-numpy-axes",
+      "version": 1,
+      "topic": "ics-numpy",
+      "family": "ics-numpy",
+      "kind": "output",
+      "origin": "variant",
+      "title": "按轴求和的方向",
+      "knowledge": "二维数组 axis 与归约（Axis; reduction）",
+      "prompt": "Write the array printed by Python.",
+      "reference": "[5 7 9]。",
+      "steps": [
+        "axis=0 消去行轴，逐列计算 1+4、2+5、3+6。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 36,
+          "label": "Part 4，shape、ndim、size 和 axis"
+        }
+      ],
+      "answer": [
+        "[5 7 9]"
+      ],
+      "code": "import numpy as np\na = np.array([[1, 2, 3], [4, 5, 6]])\nprint(a.sum(axis=0))",
+      "reference_code": "[5 7 9]"
+    },
+    {
+      "id": "ics-pandas-loc",
+      "version": 1,
+      "topic": "ics-pandas",
+      "family": "ics-pandas",
+      "kind": "single",
+      "origin": "variant",
+      "title": "行标签与位置索引",
+      "knowledge": "DataFrame 的 loc 与 iloc（Label vs. position）",
+      "prompt": "A DataFrame df has an index ['Ann', 'Bo'] and a column 'Score'. Which expression looks up Bo’s score by labels?",
+      "reference": "df.loc['Bo', 'Score']。",
+      "steps": [
+        "loc 接受标签，iloc 接受整数位置。按行名和列名同时定位一个单元时使用 loc。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 38,
+          "label": "Part 4，DataFrame 与 loc/iloc"
+        }
+      ],
+      "answer": 0,
+      "options": [
+        "df.loc['Bo', 'Score']",
+        "df.iloc['Bo', 'Score']",
+        "df.iloc[1, 'Score']",
+        "df.loc['Score', 'Bo']"
+      ]
+    },
+    {
+      "id": "ics-chart-relation",
+      "version": 1,
+      "topic": "ics-plotting",
+      "family": "ics-plotting",
+      "kind": "single",
+      "origin": "variant",
+      "title": "两项数值的关系怎么画",
+      "knowledge": "图表选择：散点图（Scatter plot; paired numerical variables）",
+      "prompt": "Which chart best shows the relationship between hours studied and score across individual students?",
+      "reference": "用散点图把每个人画成一个点。",
+      "steps": [
+        "两轴分别对应两个定量变量。柱状图偏向分类比较，折线图适合有顺序的趋势。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 40,
+          "label": "Part 4，按变量关系选择图形"
+        }
+      ],
+      "answer": 2,
+      "options": [
+        "Pie chart",
+        "Bar chart of names",
+        "Scatter plot",
+        "Histogram of study hours only"
+      ]
+    },
+    {
+      "id": "ics-precision",
+      "version": 1,
+      "topic": "ics-evaluation",
+      "family": "ics-evaluation",
+      "kind": "number",
+      "origin": "variant",
+      "title": "从混淆矩阵算精确率",
+      "knowledge": "精确率与被预测为正的样本（Precision; TP; FP）",
+      "prompt": "There are TP=18, FP=6, TN=60, and FN=16. Give precision as a fraction or decimal.",
+      "reference": "3/4 = 0.75。",
+      "steps": [
+        "精确率问的是报告为正例的样本中真的是正例的比例，所以用 TP/(TP+FP) = 18/24。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 44,
+          "label": "Part 5，混淆矩阵与评估指标"
+        }
+      ],
+      "answer": "3/4"
+    },
+    {
+      "id": "ics-recall",
+      "version": 1,
+      "topic": "ics-evaluation",
+      "family": "ics-evaluation",
+      "kind": "number",
+      "origin": "variant",
+      "title": "从混淆矩阵算召回率",
+      "knowledge": "召回率与真实正例（Recall; TP; FN）",
+      "prompt": "There are TP=18, FP=6, TN=60, and FN=6. Give recall as a fraction or decimal.",
+      "reference": "3/4 = 0.75。",
+      "steps": [
+        "召回率问的是真实为正的样本中被找出来的比例，所以用 TP/(TP+FN) = 18/24。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 44,
+          "label": "Part 5，准确率、精确率、召回率"
+        }
+      ],
+      "answer": "3/4"
+    },
+    {
+      "id": "ics-linear-border",
+      "version": 1,
+      "topic": "ics-classification",
+      "family": "ics-linear-score",
+      "kind": "output",
+      "origin": "variant",
+      "title": "阈值等号决定边界输出",
+      "knowledge": "分类器的偏置、点积和阈值（Bias; dot product; threshold boundary）",
+      "prompt": "Write both outputs, one per line. The first rule uses >, the second uses >=.",
+      "reference": "两个分数判断依次输出 0 和 1。",
+      "steps": [
+        "分数是 −3 + 2×2 −1×1 = 0。严格大于排除等号，大于等于则纳入。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 45,
+          "label": "Part 5，感知机与边界分数 0"
+        }
+      ],
+      "answer": [
+        "0\n1"
+      ],
+      "code": "score = -3 + 2 * 2 - 1 * 1\nprint(int(score > 0))\nprint(int(score >= 0))",
+      "reference_code": "0\n1"
+    },
+    {
+      "id": "ics-nearest-distance",
+      "version": 1,
+      "topic": "ics-classification",
+      "family": "ics-nearest-neighbor",
+      "kind": "single",
+      "origin": "variant",
+      "title": "比较到两个训练点的距离",
+      "knowledge": "一最近邻与平方欧氏距离（1-NN; squared distance）",
+      "prompt": "A=(0,0) has label Red, B=(3,1) has label Blue. Which label does 1-NN give to (2,1)?",
+      "reference": "Blue。",
+      "steps": [
+        "到 A、B 的平方距离分别为 5 和 1。平方根单调，比较平方距离即可。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 44,
+          "label": "Part 5，点的数值特征和分类"
+        }
+      ],
+      "answer": 1,
+      "options": [
+        "Red",
+        "Blue",
+        "A tie",
+        "No label"
+      ]
+    },
+    {
+      "id": "ics-ai-holdout",
+      "version": 1,
+      "topic": "ics-evaluation",
+      "family": "ics-evaluation",
+      "kind": "single",
+      "origin": "variant",
+      "title": "哪一部分数据用来选模型",
+      "knowledge": "训练、验证、测试集（Train; validation; test split）",
+      "prompt": "Which split should normally be used to select hyperparameters before the final performance estimate?",
+      "reference": "Validation set。",
+      "steps": [
+        "训练集拟合参数，验证集帮助比较设置，测试集提供最终估计。反复利用测试集选设置会泄露性能信息。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 46,
+          "label": "Part 5 §4，三种数据划分"
+        }
+      ],
+      "answer": 1,
+      "options": [
+        "Training only",
+        "Validation",
+        "Final test",
+        "Any of them repeatedly"
+      ]
+    },
+    {
+      "id": "ics-llm-next-token",
+      "version": 1,
+      "topic": "ics-ai-intro",
+      "family": "ics-ai-intro",
+      "kind": "single",
+      "origin": "variant",
+      "title": "语言模型预测的单位",
+      "knowledge": "标记与下一标记分布（Token; next-token distribution）",
+      "prompt": "What does a typical autoregressive language model predict from the context at each generation step?",
+      "reference": "下一 token 的概率分布。",
+      "steps": [
+        "token 可能是词的一部分、整词或符号。生成一步时按上下文计算候选 token 概率，再用解码规则选取。"
+      ],
+      "refs": [
+        {
+          "source": "ics-guide",
+          "page": 42,
+          "label": "Part 5 §1，LLM 与 token"
+        }
+      ],
+      "answer": 2,
+      "options": [
+        "A complete database row",
+        "Only a letter called a byte",
+        "A probability distribution over next tokens",
+        "A certified true statement"
+      ]
+    }
+  ]
+}
